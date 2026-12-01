@@ -2,7 +2,7 @@
 
 **`Full Stack Developer`**
 
-I entered programming through science. During my training in marine biology, I worked with real ecological data, analyses in R, and many manual processes that were hard to reproduce. To solve this, I started writing scripts, automating routines, and organizing information. Programming went from being a support tool to becoming my main focus.
+I entered programming through science. During my master in marine biology, I worked with real ecological data, analyses in R, and many manual processes that were hard to reproduce. To solve this, I started writing scripts, automating routines, and organizing information. Programming went from being a support tool to becoming my main focus.
 
 Today I build web applications, dashboards, and automation tools. I try to understand the problem before the code, because I come from a context where misinterpretation can cost months of fieldwork. From research, I bring the concern for clarity, traceability, and reproducible solutions.
 
