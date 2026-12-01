@@ -1,196 +1,90 @@
-# 👨🏻‍💻 Cezar Lugullo
+# Cezar Lugullo
 
-**`Full Stack Developer`**
+**Full stack developer.** I build product features end to end: backend, frontend, desktop app and the release pipeline that ships them.
 
-I entered programming through science. During my master in marine biology, I worked with real ecological data, analyses in R, and many manual processes that were hard to reproduce. To solve this, I started writing scripts, automating routines, and organizing information. Programming went from being a support tool to becoming my main focus.
-
-Today I build web applications, dashboards, and automation tools. I try to understand the problem before the code, because I come from a context where misinterpretation can cost months of fieldwork. From research, I bring the concern for clarity, traceability, and reproducible solutions.
-
-In the end, I didn't choose technology out of trend. It was the natural path to transform complex data and ideas into something usable for people.
-
-<p align="left">
-  <a href="https://resumeeleva.vercel.app/">
-    <img
-      alt="Resume Eleva"
-      title="My project: Resume Eleva"
-      src="https://custom-icon-badges.demolab.com/badge/Project-Resume%20Eleva-black?style=for-the-badge&logo=vercel&logoColor=white&labelColor=000000"
-    />
-  </a>
-  <a href="https://www.linkedin.com/in/cezar-araujo-7206a2195/">
-    <img
-      alt="LinkedIn"
-      title="Find me on LinkedIn"
-      src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Cezar%20Lugullo-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0066a1"
-    />
-  </a>
-  <a href="https://github.com/cezarlugullo?tab=repositories&sort=stargazers">
-    <img
-      alt="Total stars"
-      title="Total GitHub stars"
-      src="https://custom-icon-badges.demolab.com/github/stars/cezarlugullo?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=stars"
-    />
-  </a>
-  <a href="https://github.com/cezarlugullo?tab=followers">
-    <img
-      alt="Followers"
-      title="Follow me on GitHub"
-      src="https://custom-icon-badges.demolab.com/github/followers/cezarlugullo?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=followers"
-    />
-  </a>
-</p>
+I came to programming through science: working with ecological data in marine biology, I started writing scripts to make analyses reproducible. I still care most about clarity, traceability and things that can be verified.
 
 ---
 
-### 🤖 Languages & Technologies
+## Prosa · local-first meeting notes for Windows
 
-<p align="left">
-  <img align="left" alt="HTML" title="HTML" width="30px" style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-  <img align="left" alt="CSS" title="CSS" width="30px" style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-  <img align="left" alt="JavaScript" title="JavaScript" width="30px" style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-  <img align="left" alt="TypeScript" title="TypeScript" width="30px" style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
-  <img align="left" alt="React" title="React" width="30px" style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
-  <img align="left" alt="Next.js" title="Next.js" width="30px" style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" />
-  <img align="left" alt="Node.js" title="Node.js" width="30px" style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />
-  <img align="left" alt="Python" title="Python" width="30px" style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-  <img align="left" alt="R" title="R" width="30px" style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" />
-  <img align="left" alt="Git" title="Git" width="30px" style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
-  <img align="left" alt="GitHub" title="GitHub" width="30px" style="padding-right: 10px;"
-    src="https://skillicons.dev/icons?i=github" />
-  <img align="left" alt="Vercel" title="Vercel" width="30px" style="padding-right: 10px;"
-    src="https://skillicons.dev/icons?i=vercel" />
-</p>
+[Website](https://cezarlugullo.github.io/prosa/) · [Download](https://github.com/cezarlugullo/prosa/releases/latest) · [Changelog](https://cezarlugullo.github.io/prosa/changelog/)
 
-<br/>
-<br/>
+Records and transcribes meetings on the user's own computer, then completes their notes with a summary, decisions and tasks linked to the minute they were said. Built on the open-source [Vibe](https://github.com/thewh1teagle/vibe) (MIT); I've added 600+ commits since May 2026.
 
-### 📊 Statistics
+- **Desktop:** Tauri (Rust) + React/TypeScript + Tailwind.
+- **On-device speaker recognition** in a Rust crate I wrote.
+- **Self-hosted hub in Rust** that serves the update feed and keeps shared projects in sync; the app installs only updates signed with the project key.
+- **Operations:** daily encrypted backups with a weekly restore test, structured JSON logs, health checks, numbered migrations.
+- **Releases:** 22 public releases with SHA-256 checksums; CI checks the site's links, accessibility and SEO on every publish.
 
-<p>
-  <img
-    align="left"
-    alt="GitHub Stats"
-    height="200"
-    style="padding-right: 10px;"
-    src="https://github-stats-extended.vercel.app/api?username=cezarlugullo&show_icons=true&theme=tokyonight&include_all_commits=true&locale=en"
-  />
-  <img
-    align="left"
-    alt="Top Languages"
-    height="200"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=cezarlugullo&theme=tokyonight&layout=compact&custom_title=Technologies&langs_count=9"
-  />
-</p>
+<sub>The app's source is private; the public repo hosts releases and documentation.</sub>
 
-<br clear="both"/>
+## Product engineering on a SaaS platform · private codebase
+
+Full stack on a PHP platform: database, backend, UI, deployment and tests. ~760 commits since January 2026.
+
+**Across the stack:** PHP controllers and models · UI components and screens in JavaScript/CSS · Python services for the MCP integration · Docker-based deployment · Playwright end-to-end tests.
+
+Highlights:
+
+- An **OAuth 2.1 authorization server** built end to end, from its tables to the consent screen: PKCE, refresh-token rotation, revocation and client registration, so AI assistants can connect to the platform through **MCP**.
+- **Connected apps** management: users see which apps have access, with an audit trail and revocation.
+- An **AI generation pipeline** with fallback across model providers, streaming and a per-phase audit trail.
+- **Document data extraction** with LLMs, where each extracted field links back to its place in the source document.
+- **Team and permissions:** invitations that carry each member's actual permissions.
+- **End-to-end testing** with Playwright and an automated QA agent.
 
 ---
+
+## Stack
+
+**Languages:** TypeScript · JavaScript · PHP · Rust · Python  
+**Frontend & desktop:** React · Tailwind · Vite · Tauri  
+**Backend & infra:** Node.js · Docker · OAuth 2.1 · MCP  
+**Testing:** Playwright  
+**AI:** LLM APIs (OpenAI, Anthropic, Gemini) · Whisper
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/cezar-araujo-7206a2195/)
 
 <details>
-  <summary>🇧🇷 Versão em Português</summary>
+<summary>🇧🇷 Versão em português</summary>
 
-# 👨🏻‍💻 Cezar Lugullo
+# Cezar Lugullo
 
-**`Desenvolvedor Full Stack`**
+**Desenvolvedor full stack.** Construo funcionalidades de produto de ponta a ponta: backend, frontend, app desktop e o processo de release que as entrega.
 
-Entrei na programação pela ciência. Durante minha formação em biologia marinha trabalhei com dados ecológicos reais, análises em R e muitos processos manuais difíceis de reproduzir. Para resolver isso comecei a escrever scripts, automatizar rotinas e organizar informação. A programação deixou de ser apoio e virou o foco.
+Entrei na programação pela ciência: trabalhando com dados ecológicos na biologia marinha, comecei a escrever scripts para tornar as análises reproduzíveis. Continuo prezando clareza, rastreabilidade e o que pode ser verificado.
 
-Hoje desenvolvo aplicações web, dashboards e ferramentas de automação. Procuro entender o problema antes do código, porque venho de um contexto onde a interpretação errada custa meses de trabalho de campo. Trago da pesquisa a preocupação com clareza, rastreabilidade e soluções reproduzíveis.
+## Prosa · notas de reunião locais para Windows
 
-No fim, não escolhi tecnologia por tendência. Foi o caminho natural para transformar dados e ideias complexas em algo utilizável por pessoas.
+[Site](https://cezarlugullo.github.io/prosa/) · [Baixar](https://github.com/cezarlugullo/prosa/releases/latest) · [Novidades](https://cezarlugullo.github.io/prosa/changelog/)
 
-<p align="left">
-  <a href="https://resumeeleva.vercel.app/">
-    <img
-      alt="Resume Eleva"
-      title="Meu projeto: Resume Eleva"
-      src="https://custom-icon-badges.demolab.com/badge/Projeto-Resume%20Eleva-black?style=for-the-badge&logo=vercel&logoColor=white&labelColor=000000"
-    />
-  </a>
-  <a href="https://www.linkedin.com/in/cezar-araujo-7206a2195/">
-    <img
-      alt="LinkedIn"
-      title="Me encontre no LinkedIn"
-      src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Cezar%20Lugullo-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0066a1"
-    />
-  </a>
-  <a href="https://github.com/cezarlugullo?tab=repositories&sort=stargazers">
-    <img
-      alt="Total de estrelas"
-      title="Total de estrelas GitHub"
-      src="https://custom-icon-badges.demolab.com/github/stars/cezarlugullo?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-    />
-  </a>
-  <a href="https://github.com/cezarlugullo?tab=followers">
-    <img
-      alt="Seguidores"
-      title="Me siga no GitHub"
-      src="https://custom-icon-badges.demolab.com/github/followers/cezarlugullo?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=seguidores"
-    />
-  </a>
-</p>
+Grava e transcreve reuniões no próprio computador e completa as notas com resumo, decisões e tarefas ligadas ao minuto em que foram ditas. Construído sobre o [Vibe](https://github.com/thewh1teagle/vibe) (MIT), com mais de 600 commits meus desde maio de 2026.
 
----
+- **Desktop:** Tauri (Rust) + React/TypeScript + Tailwind.
+- **Reconhecimento de quem falou**, no próprio computador, num crate Rust que escrevi.
+- **Hub próprio em Rust**, que serve o feed de atualizações e sincroniza projetos compartilhados; o app só instala atualizações assinadas com a chave do projeto.
+- **Operação:** backup diário criptografado com teste semanal de restauração, logs JSON estruturados, health check e migrações numeradas.
+- **Releases:** 22 versões públicas com checksums SHA-256; a CI confere links, acessibilidade e SEO do site a cada publicação.
 
-### 🤖 Linguagens e Tecnologias
+<sub>O código do app é privado; o repositório público traz as versões e a documentação.</sub>
 
-<p align="left">
-  <img align="left" alt="HTML" title="HTML" width="30px" style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-  <img align="left" alt="CSS" title="CSS" width="30px" style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-  <img align="left" alt="JavaScript" title="JavaScript" width="30px" style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-  <img align="left" alt="TypeScript" title="TypeScript" width="30px" style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
-  <img align="left" alt="React" title="React" width="30px" style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
-  <img align="left" alt="Next.js" title="Next.js" width="30px" style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" />
-  <img align="left" alt="Node.js" title="Node.js" width="30px" style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />
-  <img align="left" alt="Python" title="Python" width="30px" style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-  <img align="left" alt="R" title="R" width="30px" style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" />
-  <img align="left" alt="Git" title="Git" width="30px" style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
-  <img align="left" alt="GitHub" title="GitHub" width="30px" style="padding-right: 10px;"
-    src="https://skillicons.dev/icons?i=github" />
-  <img align="left" alt="Vercel" title="Vercel" width="30px" style="padding-right: 10px;"
-    src="https://skillicons.dev/icons?i=vercel" />
-</p>
+## Engenharia de produto numa plataforma SaaS · código privado
 
-<br/>
-<br/>
+Full stack numa plataforma PHP: banco de dados, backend, interface, deploy e testes. Cerca de 760 commits desde janeiro de 2026.
 
-### 📊 Estatísticas
+**Em todas as camadas:** controllers e models em PHP · componentes e telas em JavaScript/CSS · serviços Python para a integração MCP · deploy com Docker · testes de ponta a ponta com Playwright.
 
-<p>
-  <img
-    align="left"
-    alt="GitHub Stats"
-    height="200"
-    style="padding-right: 10px;"
-    src="https://github-stats-extended.vercel.app/api?username=cezarlugullo&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
-  />
-  <img
-    align="left"
-    alt="Top Linguagens"
-    height="200"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=cezarlugullo&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9"
-  />
-</p>
+Destaques:
 
-<br clear="both"/>
+- **Servidor de autorização OAuth 2.1** feito de ponta a ponta, das tabelas à tela de consentimento: PKCE, rotação de refresh token, revogação e registro de clientes, para conectar assistentes de IA à plataforma via **MCP**.
+- **Apps conectados:** o usuário vê quem tem acesso, com trilha de auditoria e revogação.
+- **Pipeline de geração com IA**, com fallback entre provedores, streaming e auditoria por fase.
+- **Extração de dados de documentos** com LLM, com cada campo apontando para o trecho de origem.
+- **Equipe e permissões:** convites que levam as permissões reais de cada membro.
+- **Testes de ponta a ponta** com Playwright e um agente de QA automatizado.
 
 </details>
