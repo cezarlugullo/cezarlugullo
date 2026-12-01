@@ -2,7 +2,7 @@
 
 **Full stack developer.** I build product features end to end: backend, frontend, desktop app and the release pipeline that ships them.
 
-I came to programming through science: working with ecological data in marine biology, I started writing scripts to make analyses reproducible. I still care most about clarity, traceability and things that can be verified.
+I came to programming through science: as a marine biologist, from my undergraduate studies through my master's, I worked with ecological data and statistical analyses in R, and started writing scripts to make that work reproducible. I still care most about clarity, traceability and things that can be verified.
 
 ---
 
@@ -56,7 +56,7 @@ Highlights:
 
 **Desenvolvedor full stack.** Construo funcionalidades de produto de ponta a ponta: backend, frontend, app desktop e o processo de release que as entrega.
 
-Entrei na programação pela ciência: trabalhando com dados ecológicos na biologia marinha, comecei a escrever scripts para tornar as análises reproduzíveis. Continuo prezando clareza, rastreabilidade e o que pode ser verificado.
+Entrei na programação pela ciência: como biólogo marinho, da graduação ao mestrado, trabalhei com dados ecológicos e análises estatísticas em R, e comecei a escrever scripts para tornar esse trabalho reproduzível. Continuo prezando clareza, rastreabilidade e o que pode ser verificado.
 
 ## Prosa · notas de reunião locais para Windows
 
